@@ -1,2 +1,2 @@
-# FER-WEB2-Lab3-Part1
-FER WEB2 2026
+## FER WEB2 Lab3
+(c) Antonio Šantak 2026
